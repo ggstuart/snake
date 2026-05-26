@@ -1,0 +1,8 @@
+body {
+    display: grid;
+    min-height: 100svh;
+    margin: 0;
+}
+canvas {
+    background: linear-gradient(grey, white)
+}
